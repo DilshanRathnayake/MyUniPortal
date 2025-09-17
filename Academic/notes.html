@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>PDF Short Notes & View</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="pdf">
+  <nav class="navbar">
+    <ul class="nav_list" id="menu">
+      
+        <li><a href="index.html">Home</a></li>
+        <li><a href="pdf.html">PDF</a></li>
+        <li><a href="notes.html">ShortNotes</a></li>
+        <li><a href="questions.html">Questions</a></li>
+        <li><a href="resources.html">Resources</a></li>
+          <li> 
+              <div class="view-toggle">
+              <button id="gridView">Grid View</button>
+              <button id="listView">List View</button>
+              </div>
+        </li>
+    </ul>
+    <div class="menu-toggle" id="toggle" onclick="toggleMenu()">|||</div> 
+
+</nav>
+<div style="background-color: rgba(0,0,0,0.6);">
+  <h1 style="margin:0 20px 40px 20px; color: whitesmoke; padding-top: 20px;">My Short Notes ####</h1>
+
+
+  
+
+  <div class="contain" id="contain">
+    <div class="subContain" onclick="noteGo1()">
+      <div class="part" style="background-color: oldlace; opacity: 0.4;"></div>
+      <h3 style="padding:10px;">CSCI 21012 - Mathematics <br>Computer Science</h3>
+    </div>
+    <div class="subContain" onclick="noteGo2()">
+      <div class="part" style="background-color: lightgreen; opacity: 0.4;"></div>
+      <h3 style="padding:10px;">CSCI 21012 - webprogram <br>Computer Science</h3>
+    </div>
+    <div class="subContain" onclick="noteGo3()">
+      <div class="part" style="background-color: hotpink; opacity: 0.4;"></div>
+      <h3 style="padding:10px;">CSCI 21012 - database <br>Computer Science</h3>
+    </div>
+    <div class="subContain" onclick="noteGo4()">
+      <div class="part" style="background-color: powderblue; opacity: 0.4;"></div>
+      <h3 style="padding:10px;">CSCI 21012 - structured <br>Computer Science</h3>
+    </div>
+    <div class="subContain" onclick="noteGo5()">
+      <div class="part" style="background-color: lightsalmon; opacity: 0.4;"></div>
+      <h3 style="padding:10px;">CSCI 21012 - english <br>Computer Science</h3>
+    </div>
+    <div class="subContain" onclick="noteGo6()">
+      <div class="part" style="background-color: khaki; opacity: 0.4;"></div>
+      <h3 style="padding:10px;">CSCI 21012 - architecture <br>Computer Science</h3>
+    </div>
+    <div class="subContain" onclick="noteGo7()">
+      <div class="part" style="background-color: thistle; opacity: 0.4;"></div>
+      <h3 style="padding:10px;">CSCI 21012 - operating <br>Computer Science</h3>
+    </div>
+    <div class="subContain" onclick="noteGo8()">
+      <div class="part" style="background-color: palegreen; opacity: 0.4;"></div>
+      <h3 style="padding:10px;">CSCI 21012 - digitalElec <br>Computer Science</h3>
+    </div>
+    
+  </div>
+</div>
+  
+  <script src="script.js"></script>
+</body>
+</html>

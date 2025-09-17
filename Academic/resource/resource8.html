@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>PDF Short Notes & View</title>
+  <link rel="stylesheet" href="../style.css">
+</head>
+<body class="pdf">
+  <nav class="navbar">
+    <ul class="nav_list" id="menu">
+      
+        
+       <li><a href="../index.html">Home</a></li>
+        <li><a href="../pdf.html">PDF</a></li>
+        <li><a href="../notes.html">ShortNotes</a></li>
+        <li><a href="../questions.html">Questions</a></li>
+        <li><a href="../resources.html">Resources</a></li>
+      <li> 
+              <div class="view-toggle">
+              <button id="gridView">Grid View</button>
+              <button id="listView">List View</button>
+              </div>
+        </li>
+    </ul>
+    <div class="menu-toggle" id="toggle" onclick="toggleMenu()">|||</div> 
+</nav>
+  <h2 style="margin:0 20px 40px 20px; color: whitesmoke; padding-top: 20px;">Subject_01 RESOURCEs <br> Computer Science</h2>
+
+
+
+  <div class="container">
+    <div class="section active"  style=" background-color: palegreen; " onclick="openPDF('resources/tute 5.pdf')"><p>PDF_01 name<br>CSCI 21092 <br>Computer Science<br>(pastPapers or Tutorials)</p></div>
+
+    <div class="section"  style=" background-color: palegreen; " onclick="openPDF('resources/tute 5.pdf')"><p>PDF_02 name<br>CSCI 21092 <br>Computer Science<br>(pastPapers or Tutorials)</p></div>
+
+    <div class="section"  style=" background-color: palegreen; " onclick="openPDF('resources/tute 5.pdf')"><p>PDF_03 name<br>CSCI 21092 <br>Computer Science<br>(pastPapers or Tutorials)</p></div>
+
+    <div class="section"  style=" background-color: palegreen; " onclick="openPDF('resources/tute 5.pdf')"><p>PDF_04 name<br>CSCI 21092 <br>Computer Science<br>(pastPapers or Tutorials)</p></div>
+
+    <div class="section"  style=" background-color: palegreen; " onclick="openPDF('resources/tute 5.pdf')"><p>PDF_05 name<br>CSCI 21092 <br>Computer Science<br>(pastPapers or Tutorials)</p></div>
+
+    <div class="section"  style=" background-color: palegreen; " onclick="openPDF('resources/tute 5.pdf')"><p>PDF_06 name<br>CSCI 21092 <br>Computer Science<br>(pastPapers or Tutorials)</p></div>
+
+    <div class="section"  style=" background-color: palegreen; " onclick="openPDF('resources/tute 5.pdf')"><p>PDF_07 name<br>CSCI 21092 <br>Computer Science<br>(pastPapers or Tutorials)</p></div>
+    
+    <div class="section"  style=" background-color: palegreen; " onclick="openPDF('resources/tute 5.pdf')"><p>PDF_08 name<br>CSCI 21092 <br>Computer Science<br>(pastPapers or Tutorials)</p></div>
+  </div>
+  
+
+  <div class="nav_buttons">
+    <button onclick="prevSection()">Previous</button>
+    <button onclick="nextSection()">Next</button>
+  </div>
+
+
+  <script src="../script.js"></script>
+</body>
+</html>

@@ -1,0 +1,349 @@
+/* Reset and Base */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html, body {
+  height: 100%;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: url('images/WhatsApp Image 2024-09-04 at 13.32.27_7e0eca01.jpg') no-repeat center center/cover fixed;
+  /* color: white; */
+  overflow: hidden;
+}
+.content h1,p{
+  color: white;
+}
+/* Navigation Bar */
+.navbar {
+  background-color: rgba(0, 0, 0, 0.5);
+  padding: 20px 10px;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  backdrop-filter: blur(6px);
+
+}
+
+.nav_list {
+  list-style: none;
+  display: flex;
+  justify-content: flex-end;
+  gap: 30px;
+}
+
+.nav_list li a {
+  text-decoration: none;
+  color: white;
+  font-size: 18px;
+  position: relative;
+  padding-bottom: 4px;
+  transition: color 0.3s ease;
+}
+
+.nav_list li a:hover {
+  color: #00d4ff;
+}
+
+.nav_list li a::after {
+  content: '';
+  position: absolute;
+  width: 0;
+  height: 2px;
+  background: #00d4ff;
+  left: 0;
+  bottom: 0;
+  transition: width 0.3s;
+}
+
+.nav_list li a:hover::after {
+  width: 100%;
+}
+
+/* View Section */
+.view {
+  background-color: rgba(0, 0, 0, 0.6);
+  padding: 80px 10%;
+  text-align: center;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.first_topic {
+  font-size: 3rem;
+  font-weight: bold;
+  line-height: 1.3;
+  margin-bottom: 30px;
+  animation: fadeInDown 1s ease-out;
+}
+
+.small_text {
+  font-size: 1.5rem;
+  font-weight: bold;
+  display: block;
+  margin-top: 10px;
+  color: #ddd;
+}
+
+/* Button */
+.btn a {
+  text-decoration: none;
+  color: white;
+  border: 2px solid white;
+  padding: 14px 28px;
+  border-radius: 6px;
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+
+.btn a:hover {
+  background-color: white;
+  color: black;
+  transform: scale(1.05);
+}
+
+/* Resources / Features Section */
+.second_topic {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 10px;
+  margin-top: 80px;
+ 
+  animation: fadeInUp 1.5s ease-out;
+}
+
+.second_topic_text {
+  height: 60px;
+  padding: 10px 5px;
+  border: 1px solid white;
+  border-radius: 20px;
+  transition: 0.3s;
+  background-color: rgba(13, 0, 0, 0.05);
+}
+
+.second_topic_text:hover {
+  background-color: rgba(255, 255, 255, 0.15);
+  transform: translateY(-5px);
+}
+
+.second_topic_text a {
+  display: block;
+  width: 100%;
+  height: 100%;
+  color: white;
+  font-size: 16px;
+  font-weight: 500;
+  text-align: center;
+  line-height: 36px;
+  text-decoration: none;
+}
+
+/* Animations */
+@keyframes fadeInDown {
+  from {
+    transform: translateY(-40px);
+    opacity: 0;
+  }
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+
+@keyframes fadeInUp {
+  from {
+    transform: translateY(40px);
+    opacity: 0;
+  }
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+@media(max-width:780px){
+    body{
+        overflow: auto;
+    }
+}
+
+
+
+/* -------------------------------------------------------- */
+
+/* pdf.html */
+
+body.pdf{
+  overflow: auto;
+}
+
+
+.contain{
+    display: grid;
+    gap: 10px;
+    grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+     
+ }
+ .subContain{
+    cursor: pointer;
+    border: 1px solid black;
+    border-radius: 6px;
+    margin: 10px;
+    height: 200px;
+    color: white;
+   
+ }
+ .part{
+  color: #00d4ff;
+  height: 60%;
+  border-bottom: 1px solid black;
+  border-radius: 6px;
+ }
+
+ .list-view{
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+ }
+
+ .view-toggle{
+  justify-content: right;
+  gap: 10px;
+  margin-left: 10px;
+ display: flex;
+ }
+ 
+ .view-toggle button{
+  padding: 5px 10px;
+  font-size: 8px;
+  border: none;
+  border-radius: 6px;
+  background-color: #ddd;
+  cursor: pointer;
+  transition: 0.3s;
+ }
+ .view-toggle button.active{
+  background-color: #007bff;
+  color: #fff;
+  font-weight: bold;
+  transform: scale(1.05);
+ }
+ .subContain{
+  text-decoration: none;
+  transition: all 0.2s ease;
+
+ }
+ .subContain:hover{
+  text-decoration: underline;
+ }
+@media(min-width: 720px){
+  .contain{
+    gap: 20px;
+     
+ }
+  .subContain{
+    height: 400px;
+    margin: 30px;
+  }
+  .subContain h3{
+    margin-top: 60px;
+  }
+}
+
+ /* --------------------------------------------- */
+
+ /* subject1.html */
+
+ .section{
+  display: none;
+  padding: 30px;
+ 
+  margin: 20px;
+  text-align: center;
+  border-radius: 8px;
+  opacity: 0.7;
+  cursor: pointer;
+  
+   
+ }
+
+ .section.active{
+  display: block;
+  margin-top: 100px;
+ 
+ 
+ }
+ .section p{
+   color: black;
+   font-weight: bold;
+ }
+  
+ .nav_buttons{
+  position: absolute;
+  bottom: 20px;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  
+ }
+ .nav_buttons button{
+  padding: 8px 28px;
+  color: white;
+  background-color: #0376f2;
+  opacity: 0.6;
+  cursor: pointer;
+ }
+
+ @media(min-width:780px){
+   .nav_buttons button{
+    opacity: 1;
+   }
+  
+}
+@media(min-width: 720px){
+  .nav_buttons button{
+    padding: 20px 60px;
+    margin-bottom: 100px;
+    font-size: 40px;
+  }
+}
+
+/* ----------------------------------------------- */
+/* responsive for navigation bar */
+.menu-toggle{
+  display: none;
+  font-size: 24px;
+  cursor: pointer;
+}
+
+@media (max-width:720px){
+  .nav_list{
+    display: none;
+    flex-direction: column;
+    background: #264f76;
+    position: absolute;
+    top: 70px;
+    right: 0;
+    width: 100%;
+    padding: 10px;
+    opacity: 0.8;
+  }
+  .nav_list li a{
+    margin: 10px 0;
+
+  }
+  .menu-toggle{
+    display: grid;
+    color: #ddd;
+    margin-right: 20px;
+   justify-items: right;
+  }
+}
+
+/* -------------------------------------------------- */
+
+/* index note */
+

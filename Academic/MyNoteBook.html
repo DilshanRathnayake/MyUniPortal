@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Note Saver</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+  <style>
+    body{
+        overflow: auto;
+    }
+    h2 {
+      text-align: center;
+    }
+    input, textarea, button, select {
+      width: 100%;
+      padding: 10px;
+      margin-top: 10px;
+      font-size: 16px;
+    }
+ .container {
+      max-width: 500px;
+      margin: auto;
+      background: white;
+      padding: 20px;
+      border-radius: 8px;
+      margin-top: 80px;
+    }
+    #noteDisplay {
+      margin-top: 15px;
+      background: #eee;
+      padding: 10px;
+      border-radius: 5px;
+      white-space: pre-wrap;
+    }
+  </style>
+</head>
+<body>
+     <nav class="navbar">
+    <ul class="nav_list" id="menu">
+      
+        <li><a href="index.html">Home</a></li>
+        <li><a href="pdf.html">PDF</a></li>
+        <li><a href="notes.html">ShortNotes</a></li>
+        <li><a href="questions.html">Questions</a></li>
+        <li><a href="resources.html">Resources</a></li>
+          <!-- <li> 
+              <div class="view-toggle">
+              <button id="gridView">Grid View</button>
+              <button id="listView">List View</button>
+              </div>
+        </li> -->
+    </ul>
+    <div class="menu-toggle" id="toggle" onclick="toggleMenu()">|||</div> 
+
+</nav>
+
+  <div class="container">
+    <h2>My Notes</h2>
+    
+    <input type="text" id="noteTitle" placeholder="Note Title">
+    <textarea id="noteContent" placeholder="Write your note here..."></textarea>
+    <button onclick="saveNote()">Save Note</button>
+
+    <h3>Saved Notes:</h3>
+    <select id="noteList" onchange="showNote()">
+      <option disabled selected>Select a note</option>
+    </select>
+
+    <div id="noteDisplay"></div>
+
+    <button onclick="clearNote()">Clear All Notes</button>
+  </div>
+
+  
+
+  <script src="script.js"></script>
+  <script>
+    let notes = [];
+
+    // Load saved notes into dropdown
+    function loadNotes() {
+      const noteList = document.getElementById('noteList');
+      notes = JSON.parse(localStorage.getItem('notes')) || [];
+      noteList.innerHTML = '<option disabled selected>Select a note</option>';
+
+      notes.forEach((note, index) => {
+        const option = document.createElement('option');
+        option.textContent = note.title;
+        option.value = index;
+        noteList.appendChild(option);
+      });
+    }
+
+    // Show selected note's content
+    function showNote() {
+      const index = document.getElementById('noteList').value;
+      const display = document.getElementById('noteDisplay');
+      if (notes[index]) {
+        display.textContent = notes[index].content;
+      }
+    }
+// Save note and reload page
+    function saveNote() {
+      const title = document.getElementById('noteTitle').value.trim();
+      const content = document.getElementById('noteContent').value.trim();
+
+      if (title && content) {
+        const newNote = { title, content };
+        const saved = JSON.parse(localStorage.getItem('notes')) || [];
+        saved.push(newNote);
+        localStorage.setItem('notes', JSON.stringify(saved));
+        location.reload(); // Reload to update dropdown
+      } else {
+        alert('Please enter both title and content.');
+      }
+    }
+
+    window.onload = loadNotes;
+    
+    
+    
+    function clearNote(){
+        if(confirm("Are you sure yoou want to clear all notes?")){
+            localStorage.removeItem('notes');
+            location.reload();
+        }
+    }
+
+
+
+
+
+
+
+  </script>
+
+</body>
+</html>
